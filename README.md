@@ -26,11 +26,11 @@ Option 1: Google Gemini CLI
 Option 2: Google ADK natively
 Option 3: Google ADK in Colab
 
-Steps for Google ADK in Colab (i.e. Option 3)
-# 1. Add your Data Commons and Gemini API keys to the notebook’s secrets:
-# 2. Import required libraries and initialize secrets.
-# 3. Start the Data Commons MCP server in a subprocess.
-# 4.a. Set up your agent.
-# 4.b. Define the agent’s core instructions (system prompt).
-# 4.c. Create the agent and initialize a session
-#🚀5. Take your agent for a spin!
+**Steps for Google ADK in Colab (i.e. Option 3)**
+**# 1. Add your Data Commons and Gemini API keys to the notebook’s secrets:
+**# 2. Import required libraries and initialize secrets.
+**# 3. Start the Data Commons MCP server in a subprocess.
+****# 4.a. Set up your agent.****
+**# 4.b. Define the agent’s core instructions (system prompt).
+**# 4.c. Create the agent and initialize a session********
+#🚀5. Take your agent for a spin!**
